@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RevolutionNova Web Solutions</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+line-height:1.7;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px 70px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+}
+
+header h1{
+font-weight:600;
+letter-spacing:1px;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+opacity:.6;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+opacity:.9;
+margin-bottom:30px;
+}
+
+.mainBtn{
+padding:14px 32px;
+border:none;
+border-radius:25px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+.mainBtn:hover{
+transform:scale(1.1);
+}
+
+/* SECTIONS */
+
+section{
+padding:90px 12%;
+}
+
+h2{
+text-align:center;
+margin-bottom:70px;
+font-size:36px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:45px;
+}
+
+.box{
+padding:28px;
+border-radius:18px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+transition:.4s;
+}
+
+.box:hover{
+transform:translateY(-8px);
+background:rgba(255,255,255,0.15);
+}
+
+.highlight{
+color:#4fc3f7;
+font-weight:bold;
+}
+
+/* INFO TEXT */
+
+.infoText{
+margin-top:60px;
+max-width:900px;
+margin-left:auto;
+margin-right:auto;
+opacity:.9;
+font-size:17px;
+}
+
+/* PACKAGES */
+
+.packGrid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:45px;
+}
+
+.plan{
+
+padding:40px;
+width:300px;
+border-radius:20px;
+
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+
+transition:.4s;
+}
+
+.plan:hover{
+transform:scale(1.05);
+background:rgba(255,255,255,0.15);
+}
+
+.price{
+font-size:34px;
+color:#4fc3f7;
+font-weight:bold;
+margin:15px 0;
+}
+
+.plan ul{
+list-style:none;
+line-height:32px;
+margin-bottom:20px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+padding:90px 20px;
+background:rgba(255,255,255,0.05);
+margin-top:80px;
+}
+
+.email{
+font-size:20px;
+color:#4fc3f7;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>RevolutionNova</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#benefits">Benefits</a>
+<a href="#choose">Why Us</a>
+<a href="#packages">Packages</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<div class="hero">
+
+<h2>Build a Professional Website for Your Business</h2>
+
+<p>
+RevolutionNova helps businesses create a strong digital presence with modern,
+professional websites designed to attract customers and build credibility.
+</p>
+
+<button class="mainBtn" onclick="scrollPackages()">Included Packages</button>
+
+</div>
+
+
+<section id="benefits">
+
+<h2>Why Having a Website is Useful</h2>
+
+<div class="grid">
+
+<div class="box">
+<h3 class="highlight">24/7 Online Presence</h3>
+<p>Your business remains accessible to customers anytime.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Builds Customer Trust</h3>
+<p>A professional website increases credibility and reliability.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Reach More Customers</h3>
+<p>A website helps people from many locations discover your business.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Better Marketing</h3>
+<p>Your website becomes a powerful platform for promotion.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Business Growth</h3>
+<p>Strong online presence increases opportunities and sales.</p>
+</div>
+
+</div>
+
+<div class="infoText">
+
+<p>
+A professional website is one of the most important tools for modern businesses.
+Most customers today search online before choosing a service or product.
+A website allows them to quickly learn about your business and contact you easily.
+</p>
+
+<p>
+With a website, your business can showcase services, highlight experience,
+and provide important information in a professional format.
+It acts as a digital office that is open for customers all the time.
+</p>
+
+<p>
+Businesses that invest in websites often experience higher customer trust,
+better brand recognition, and more opportunities to grow.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="choose">
+
+<h2>Why Choose RevolutionNova</h2>
+
+<div class="grid">
+
+<div class="box">
+<h3 class="highlight">Modern Design</h3>
+<p>Clean and visually attractive websites.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Affordable Pricing</h3>
+<p>Professional websites starting from ₹1999.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Fast Delivery</h3>
+<p>Most websites delivered within 3–5 days.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Mobile Friendly</h3>
+<p>Optimized for phones, tablets, and desktops.</p>
+</div>
+
+<div class="box">
+<h3 class="highlight">Reliable Support</h3>
+<p>Support even after project completion.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="packages">
+
+<h2>Our Packages</h2>
+
+<div class="packGrid">
+
+<div class="plan">
+
+<h3>Basic</h3>
+
+<div class="price">₹1999</div>
+
+<ul>
+<li>✔ 1 Page Website</li>
+<li>✔ Mobile Friendly</li>
+<li>✔ Contact Section</li>
+<li>✔ Basic SEO Setup</li>
+</ul>
+
+</div>
+
+
+<div class="plan">
+
+<h3>Prestige</h3>
+
+<div class="price">₹2499</div>
+
+<ul>
+<li>✔ 3 Page Website</li>
+<li>✔ Professional Design</li>
+<li>✔ Contact Form</li>
+<li>✔ SEO Setup</li>
+</ul>
+
+</div>
+
+
+<div class="plan">
+
+<h3>Luxury</h3>
+
+<div class="price">₹2999</div>
+
+<ul>
+<li>✔ 5 Page Website</li>
+<li>✔ Premium UI Design</li>
+<li>✔ SEO Optimization</li>
+<li>✔ Fast Performance</li>
+<li>✔ Priority Support</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+<div class="contact" id="contact">
+
+<h2>Contact RevolutionNova</h2>
+
+<p>Email us for orders or questions</p>
+
+<p class="email">revolution0nova@gmail.com</p>
+
+<p>Response time: within 24 hours</p>
+
+</div>
+
+
+<script>
+
+function scrollPackages(){
+document.getElementById("packages").scrollIntoView({
+behavior:"smooth"
+});
+}
+
+</script>
+
+</body>
+</html>
